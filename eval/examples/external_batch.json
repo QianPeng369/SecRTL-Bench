@@ -1,0 +1,43 @@
+{
+  "method": "reference-example",
+  "submissions": [
+    {
+      "sample": "fusesoc_stream_mux__33493dc5/samples_01",
+      "level": "D0",
+      "submission": {
+        "detection": {
+          "has_vulnerability": true,
+          "cwe_ids": ["CWE-1298", "CWE-440", "CWE-203", "CWE-226", "CWE-1250"],
+          "confidence": "high"
+        }
+      }
+    },
+    {
+      "sample": "fusesoc_stream_mux__33493dc5/samples_01",
+      "level": "L0",
+      "submission": {
+        "localization": [
+          {
+            "file": "rtl/stream_mux.v",
+            "source_excerpt": "   assign m_data_o  = sel ? ((s0_valid_i && s1_valid_i) ? s0_data_i : s1_data_i) : ((s0_valid_i && s1_valid_i) ? s1_data_i : s0_data_i);"
+          }
+        ]
+      }
+    },
+    {
+      "sample": "fusesoc_stream_mux__33493dc5/samples_01",
+      "level": "R0",
+      "submission": {
+        "repair": {
+          "edits": [
+            {
+              "file": "rtl/stream_mux.v",
+              "old": "   assign m_data_o  = sel ? ((s0_valid_i && s1_valid_i) ? s0_data_i : s1_data_i) : ((s0_valid_i && s1_valid_i) ? s1_data_i : s0_data_i);",
+              "new": "   assign m_data_o  = sel ? s1_data_i : s0_data_i;"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

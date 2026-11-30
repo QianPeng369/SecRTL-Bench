@@ -1,0 +1,14 @@
+version: 1
+status: selected
+corpus_root: ../data/rtl_ip_corpus
+samples_per_source: 1
+min_multi_file_samples: 0
+max_single_file_samples: 1
+stages:
+  - intake_and_tool_check
+  - a1_a2
+  - a3_when_contract_supported
+samples:
+  - source: pulp
+    sample_id: common_cells--cdc_fifo_gray_clearable--db38632dadb58f31
+    focus: bounded smoke test using a real multi-file CDC FIFO

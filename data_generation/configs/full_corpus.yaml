@@ -1,0 +1,58 @@
+# Full released SecRTL-Bench IP corpus run: packaged samples from the selected
+# sources (no Ibex, cheriot or vexriscv in this corpus release). No A1/A2/A3/A4
+# seeds. Breadth-first: at most one contract per baseline, so unique-IP coverage
+# is prioritized. Quality gates (functional mutation, structural coverage,
+# checker calibration) are unchanged.
+paths:
+  corpus: ../data/rtl_ip_corpus
+  cwe: ../hardware_design_cwe/cwe_1194_v4.20.json
+  tools: /path/to/oss-cad-suite/bin
+llm:
+  base_url: https://api.openai.com/v1
+  model: gpt-6.1-sol
+  stream: true
+  timeout_seconds: 60
+  request_deadline_seconds: 420
+  api_key_env: RTLBENCH_API_KEY
+  max_transport_attempts: 10
+  serialize_requests: false
+  backoff_seconds: 5
+  concurrency_backoff_seconds: 15
+  max_backoff_seconds: 180
+retry:
+  default_max_attempts: 8
+  a3_max_attempts: 10
+  max_total_case_llm_calls: 140
+cwe:
+  top_k: 20
+pilot:
+  selection_file: configs/full_corpus_sources.yaml
+agents:
+  staged_a3: true
+  functional_impact_model: true
+  a3_baseline_attempts: 8
+  a3_challenge_attempts: 4
+  require_operation_coverage: true
+  require_multi_functional: true
+  functional_mutation_enabled: true
+  functional_mutation_budget: 8
+  functional_mutation_timeout: 60
+  functional_mutation_max_seconds: 900
+  functional_mutation_refine: true
+  functional_mutation_min_score: 0.6
+  functional_mutation_refine_attempts: 1
+  structural_coverage_enabled: true
+  structural_coverage_timeout: 120
+  expand_contracts: true
+  max_contracts_per_ip: 6
+  context_chars: 120000
+  infrastructure_retries: 1000
+  infrastructure_retry_forever: true
+  a2_ensemble_passes: 2
+  a2_retry_no_contract: true
+  multi_granularity:
+    enabled: true
+    ablation_enabled: true
+    ablation_max_variants: 4
+    use_contract_evidence: true
+    preserve_single_site_fallback: true

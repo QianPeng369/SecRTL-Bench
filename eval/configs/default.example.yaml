@@ -1,0 +1,23 @@
+# Paths resolve relative to the project root, independent of the shell cwd.
+dataset: data/SecRTL-Bench_Data
+output_root: eval/outputs
+llm:
+  base_url: https://api.example.com/v1
+  model: YOUR_MODEL_NAME
+  api_key_env: RTLBENCH_API_KEY
+  stream: true
+  timeout_seconds: 300
+  request_deadline_seconds: 900
+  reasoning_effort: low
+  max_transport_attempts: 5
+  backoff_seconds: 2
+  concurrency_backoff_seconds: 8
+  max_backoff_seconds: 30
+knowledge:
+  path: hardware_design_cwe/cwe_1194_v4.20.json
+  mode: full
+evaluation:
+  # null: use RTLBENCH_EDA_BIN if set, otherwise discover tools on PATH.
+  tools: null
+  timeout_seconds: 240
+  max_context_chars: 2000000

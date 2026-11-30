@@ -1,0 +1,31 @@
+# Bounded smoke-test configuration: enough to execute every role once,
+# not a capability verdict. Use configs/full_corpus.yaml for real runs.
+paths:
+  corpus: ../data/rtl_ip_corpus
+  cwe: ../hardware_design_cwe/cwe_1194_v4.20.json
+  tools: /path/to/oss-cad-suite/bin
+llm:
+  base_url: https://api.openai.com/v1
+  model: gpt-6.1-sol
+  stream: true
+  timeout_seconds: 180
+  request_deadline_seconds: 300
+  api_key_env: RTLBENCH_API_KEY
+  max_transport_attempts: 3
+  backoff_seconds: 2
+  concurrency_backoff_seconds: 8
+  max_backoff_seconds: 60
+retry:
+  default_max_attempts: 3
+  a3_max_attempts: 2
+  max_total_case_llm_calls: 30
+cwe:
+  top_k: 20
+pilot:
+  selection_file: configs/smoke_selection.yaml
+agents:
+  functional_impact_model: true
+  require_operation_coverage: true
+  expand_contracts: false
+  max_contracts_per_ip: 1
+  context_chars: 120000

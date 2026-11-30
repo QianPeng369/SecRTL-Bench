@@ -1,0 +1,3 @@
+# Standalone evaluation runtime; no data-generation package is required.
+pydantic>=2,<3
+PyYAML>=6

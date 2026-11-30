@@ -1,0 +1,21 @@
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# Local evaluation profiles (only sanitized templates are published)
+eval/configs/*.yaml
+!eval/configs/default.example.yaml
+!eval/configs/batch.example.yaml
+
+# Generated evaluation artifacts and local Python environments
+eval/outputs/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.coverage
+htmlcov/
+*.lock

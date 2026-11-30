@@ -1,0 +1,10 @@
+# Evaluation runtime (also covers the data-generation runtime dependencies)
+-r eval/requirements.txt
+
+# Test dependencies
+pytest>=8
+
+# Build backend for optional `pip install -e ./data_generation`
+setuptools>=68
+wheel
+

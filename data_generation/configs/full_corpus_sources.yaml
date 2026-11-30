@@ -1,0 +1,2712 @@
+version: 1
+status: selected
+corpus_root: ../data/rtl_ip_corpus
+samples_per_source: 1
+min_multi_file_samples: 0
+max_single_file_samples: 696
+stages:
+- intake_and_tool_check
+- a1_a2
+- a3_when_contract_supported
+- cvr_when_baseline_calibrated
+samples:
+- source: caliptra
+  sample_id: caliptra--ahb_lite_bus--ahb_lite_2to1_mux--c30f33c2fd59064e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--axi_sub--axi_sub--b85e54fe10d6033d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--axi_dma--axi_dma_top--b366a8edcad211ac
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--csrng--csrng--a98d5cfe25757873
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--datavault--dv--9cae4337628291e8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--doe_ctrl--doe_ctrl--ac1e65a07184e5f7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--ecc_top--ecc_top--10fb5b42dae4a625
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--entropy_src--entropy_src--7479da27a0f9472f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--hmac_ctrl--hmac_ctrl--dd1d7f7f1f782289
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--hmac_drbg--hmac_drbg--7da56098de05ef22
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--keyvault--kv--06feaef421bd42d1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--keyvault--kv_read_client--ff7fa88a027f938c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--keyvault--kv_write_client--2ea7362dbf4da177
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--pcrvault--pv--a19691b08385d471
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--el2_veer_wrapper--el2_veer_wrapper--87245b290d27ca7f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sha256_ctrl--sha256_ctrl--c8b9b756465a6f29
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sha512_ctrl--sha512_ctrl--7db967a1fa030e2a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sha512_masked_core--sha512_masked_core--be2d6ef8684e76d8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--spi_host--spi_host--6c46c02acc2918f7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--uart--uart--ee813c6060ec51e2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--abr_sampler_top--abr_sampler_top--eb5330dab0a2b6c5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--abr_sha3--abr_sha3--38f24cc740ce48ca
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--barrett_reduction--barrett_reduction--92462d2a3826d93a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--barrett_reduction--masked_barrett_reduction--0ba1970bf630db25
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--cbd_sampler--cbd_sampler_ctrl--b1eefdddd50ae3de
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--compress--compress--d0d1a3efe8e6dd0f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--compress--compress_top--6dad1d55dc4b6373
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--decompose--decompose--1ce220f9d1c353d4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--decompress--decompress--9f3d430ae56b06b6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--decompress--decompress_top--36770d9bb8a1e38e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--exp_mask--exp_mask_ctrl--8f799807b56fe3c6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--makehint--makehint--a3627d561452068c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--norm_check--norm_check--1da0b955845bb3ba
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--norm_check--norm_check_top--38bbf8c79381c926
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--ntt_top--ntt_top--c3ae5abc04bcec90
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--pkdecode--pkdecode--d384e9dec992b0e1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--power2round--power2round_top--be40ef9ab13499c2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--rej_bounded--rej_bounded_ctrl--6efc15f20d57e931
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--rej_sampler--rej_sampler_ctrl--a06b7cc545af7f3b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sample_in_ball--sample_in_ball_ctrl--f120375aaa3aca46
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sigdecode_z--sigdecode_z_top--63c77db6bdbcdc15
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sigencode_z--sigencode_z_top--69e5dbc56ca77cf2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--sigdecode_h--sigdecode_h--e77c5e33f82f7902
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--skdecode--skdecode_top--3ca53107171000b4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: caliptra
+  sample_id: caliptra--skencode--skencode--f45c8ba788cd2a4e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_core--default--4cd9c3bba254f1ac
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_alu--default--9bf14f261a464288
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_compressed_decoder--default--caf0e3c98b358661
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_decoder--default--7c7a82116b178c63
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_sequencer--default--98aea0292fdaaf01
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_register_file_wrapper--default--914678fcaae22654
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_cs_registers--default--f0f1fdfa333f146f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_pmp--pmp4--6ef0615671c76d91
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_mpu--pmp4--74e35b8fd436010f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_pc_check--default--bad6bf3f122293c3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cv32e40s
+  sample_id: cv32e40s--cv32e40s_int_controller--default--f2c7420604b69089
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_alu--5b4c704697b9919d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_ariane_regfile--37440154ea7df709
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_axi_shim--1f2f229847c5b3e4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_bht2lvl--950fffc04b1793cc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_btb--6d0b909a78258dc6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_commit_stage--27d8bcfe82230103
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_compressed_decoder--2b7844992de79804
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_controller--0540009ac73f9f07
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_decoder--24c1579667c71e33
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_instr_realign--1122dafc88d6b26b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_instr_scan--c4af4b70a84f7ece
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_issue_read_operands--9bc30de2dcd44385
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_issue_stage--3dab024a8afcade6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_load_unit--a2982374ae24748f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_lsu_bypass--00f179789cb08b35
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_miss_handler--6c4a275ee37a31da
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_mult--8cd7f3b474da3a1e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_multiplier--d6f2f0382e22ce09
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_perf_counters--e5980bc6d874fd1e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_pmp--c2dce36a6d9831ae
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_pmp_data_if--766facaf036ad6c7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_ras--5afefbb27253631d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_scoreboard--13f2630258bc6a54
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_serdiv--f5bc4c769d6d5718
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: cva6
+  sample_id: cva6--cva6_corpus_wt_dcache_missunit--15fe39f63d366230
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: SD-card-controller_0-r3--sdc_controller--c605e5006f07ffa2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: ac97_1.2-r1--ac97_top--b8e82ee9c16e8851
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: adv_debug_sys_3.1.0-r1--adbg_top--8b104f3d51e01516
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bespoke-silicon-group_basejump_stl_rtl_0.0.1--bsg_8b10b_encode_comb--48eb3383c161cc40
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bespoke-silicon-group_basejump_stl_rtl_0.0.1--bsg_8b10b_shift_decoder--caf344796517fa16
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bespoke-silicon-group_basejump_stl_rtl_0.0.1--bsg_tag_bitbang--32bec2ea96a853a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--addRecFN--d9185fbc3232dc8f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--compareRecFN--cb15afeb2818392c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--divSqrtFN--1a63645c672029e4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--iNToRecFN--28ec6f43b83c9d00
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--mulAddRecFN--bc9898df72d169db
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--mulRecFN--5ad821c40a5bf99a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--recFNToIN--7eb7a08fd36100be
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: bsg-external_hardfloat_0.0.1--recFNToRecFN--2b0b3365589f730b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: cdc_utils_0.1-r1--cc561--3b6bc22fdc6bf915
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: ethmac_0-r1--ethmac--5a2a1b7921b8a3ac
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: fifo_1.3-r1--dual_clock_fifo--9f1814c9ad661821
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: fifo_1.3-r1--fifo_fwft--edc8475171d58081
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: fifo_1.3-r1--fifo--b31565d36d4ee223
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: iobundle_py2hwsw_iob_cache_axi_0.71--iob_cache_axi--b41c10228029da92
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: iobundle_py2hwsw_iob_cache_iob_0.71--iob_cache_iob--841188d7e710fc39
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: iobundle_py2hwsw_iob_uart16550_0.1--iob_uart16550--4b6494d015ece42b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: jtag_tap_1.13-r1--tap_top--b9f5a36885b1c77d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: mor1kx_5.2--mor1kx--f44534c5a6e02cf2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: ompic_1.0-r1--ipi--420bbcb07ae6c2cd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: or1k_bootloaders_0.9.1-r1--wb_bootrom--70adb8348efe6305
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--cdc_fifo_2phase--9843c4685a77ebaa
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--cdc_fifo_gray--b49f89df7c2a52b3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--clk_div--69279f6b945ad2ce
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--exp_backoff--6daa9703b41f62a6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--fifo--411654e2f9e9e06a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--find_first_one--fb2c430c7b8634de
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--generic_LFSR_8bit--42f8d67582b116ec
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--isochronous_spill_register--ad03565d14f15d88
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--lfsr--fdde22e1e719d1c1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--lfsr_8bit--8d71f3e3b57c364e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--mv_filter--56820ec3b032ee3e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--plru_tree--6b14fd7d430a3683
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--prioarbiter--b4f925b345fbca9a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_delay--eedbbd2a3d6cfd80
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_filter--7af430f53f195a78
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_fork_dynamic--d078135b08e3c550
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_join--76439a4ebbeea408
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_mux--b6c0c4b226a37d30
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_register--9ae504b909ca09b1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: pulp-platform.org_common_cells_1.20.0--stream_to_mem--3f762c4c9c57b4d8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: serv_1.1.0--serv_rf_top--bd5bc20c117e4df8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: servant_1.1.0--servant--55490b82ab45de4c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: serving_1.1.0--serving--411777ba27304282
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: stream_utils_1.3-r1--stream_downsizer--68b083fc89c196f2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: stream_utils_1.3-r1--stream_dual_clock_fifo--e202158a316511d3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: stream_utils_1.3-r1--stream_fifo--0a76dd4b70ecc7fe
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: stream_utils_1.3-r1--stream_mux--7cb631bd5dd3777c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: stream_utils_1.3-r1--stream_upsizer--554402a91ef9fb2b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: timer_1.0-r1--tc--4ae30f2f73225e85
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: uart16550_1.5.5-r1--uart_top--0456159bb27ccf82
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: verilog-arbiter_0-r3--arbiter--b10a2122f64b6047
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: verilog-axis_0-r3--axis_arb_mux--0e529f38a9bd35eb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: verilog-axis_0-r3--axis_async_fifo--db920952dfcf4499
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: wb_intercon_1.4.1--wb_arbiter--29d5f8f740934cd0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: wb_intercon_1.4.1--wb_data_resize--847c789a74f434f1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: wb_intercon_1.4.1--wb_mux--f0002e086b514056
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: wb_streamer_1.1-r1--wb_stream_reader--80d51d7cd3763703
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: fusesoc
+  sample_id: wb_streamer_1.1-r1--wb_stream_writer--1f1b7bba2bc2463a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: 10_100m_ethernet-fifo_convertor--EthernetModule--346bcc9c29c8d8c5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: 16x2_lcd_display_driver--lcd_fpga--8970418e2b80ba58
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: 8bit_vedic_multiplier--vedic8x8--8c57fddd926e67d9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: a429_transmitter_receiver--a429_rx_iface--fc49e76aa4376d6b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: a429_transmitter_receiver--a429_tx_iface--81bd3a15117d8b12
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ac97--ac97_top--87133313e284eeb1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ae18--ae18_core--1db36bebdfdbd697
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--aeMB2_edk62--f058d430216eea6d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--aeMB2_edk63--253cda524cf8d9ac
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--aeMB2_spsram--157f691782059814
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--aeMB_core--335429718f9a7ada
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--aeMB_sim--9c57306f43f8eb95
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_dparam--b23cda06b8e745ed
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_dpsram_rbw--230032e3ab01eced
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_dpsram_wbr--9b238a276b80c4e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_sparam--f7083f5633fa997f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_spsram_rbw--28ed65ad49997b76
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_spsram_wbr--640eee7892b64f02
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_stack--9bc5cdd3622cbfe9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_tpsram_rbw--98df704d5f48f0a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--fasm_tpsram_wbr--546b73c82d63447c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--vpio_gpio--d20789b0b3c4781b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aemb--vpio_mspi--187eb023bb8b9211
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes-128_pipelined_encryption--Top_PipelinedCipher--3cff0d3092ecfa7c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes-encryption--aes_cipher_top--12aa9bb0ba15b343
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes-encryption--aes_cipher_top--40885bd4d04f0818
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes-encryption--aes_cipher_top--f69656b2756f8d0d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes_core--aes_inv_cipher_top--b309d6cd6a572c53
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aes_highthroughput_lowarea--aes--249eb9cf079ab4f6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: apb2spi--APB_SPI_top--61b20e0b1eb42107
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: apbi2c--i2c--c7e3f04d7d29a48f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: aquarius--top--a23da0fb0704cf6d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: avr8--rAVR--cc86173ef8272619
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: bch_configurable--test_bch_bm--7d93ff960234accb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: bch_configurable--test_correct--c906dd6da4dd13a4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: binary_to_bcd--binary_to_bcd--19b155b1c9092ab5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--arbiter--75d85b6fc2513f24
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--bc_fifo_basic--ea033e377b2c39ed
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--clock_detect--580f512200edeaba
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--clock_switch2_basic--511a2b6b505547e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--clock_switch3_basic--1970b2387e54faf2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--clock_switch4_basic--76ce0cd81fabbeae
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--clock_switch8_basic--07e040006981e6e1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--debouncer--58bb3934badd66f1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: boundaries--oc_fifo_basic--dec0f6515cc793de
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: brainfuckcpu--brainfuck_cpu--51c35c23e86611b8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: brsfmnce--BRSFmnCE--8d37ef19f4bdab71
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: bubblesortmodule--bublesort--fc2280589d8e8c72
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ca_prng--ca_prng--0a6e9935bde9f482
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: cavlc--cavlc_top--83e571245983f67b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: cfi_ctrl--cfi_ctrl--da06b81a0890ef0b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: configurable_crc_core--cfg_crc--cb1e2ee4b4945400
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: cpu8080--cpu8080--213ea96be177de2d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: cr_div--cr_div--40996b47492e2b18
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: crcahb--crc_ip--613e237d4df55ff5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: csa--group_decrypt--1aa7ca144116c930
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: csa--key_schedule--c75536291b3a0ce3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: csa--led_cnt--ddf06b4ef82697fc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: datetime--Datetime--5e8fdf369bc2704d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: datetime--rfDatetime--2afde3ba5ffadb94
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: des--des--68007049ee9aa80c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: des--des3--5caaab9233ecda4e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: des--des3--d46eba9e81aa6652
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: des--key_selh--04908b40412a1848
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: double_fpu--fpu--0b92264064970915
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: dpll-isdn--dpll--7c20fafda40e64c2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ecg--point_scalar_mult--1c546253fe221e03
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ethmac--ethmac--362e9538ac3d6e10
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ezusb_io--ezusb_io--d59c9e357e1f2ea8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fast_antilog--AntiLog2--cb6b40d67bfcc8fd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fast_log--Log2highacc--03cd4a196266b69a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fast_log--Log2pipelined--b548802ad8a34185
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fht--fht--38770a345413d2d2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fixed_point_arithmetic_parameterized--qadd--737a8728a809ba5b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fixed_point_arithmetic_parameterized--qdiv--55b3bae69347d9a6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: fpga-median--median--5ac4ad4ab76bac18
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: freq_div--divider--47a21fe93f2d0c0d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ft816float--FT816Float--26b1acfef905d819
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ft816float--FT816FloatSingle--5fedfcc80ca8ada9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ftdi_wb_bridge--ftdi_if--15c6ddff3704cea6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gcm-aes--gcm_aes_v0--2df673a297a63f24
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: generic_parameterized_carry_lookahead_adder--carry_lookahead_adder--b0048f5ce697f6be
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: generic_parameterized_mux--Nx1_mux--353f6861eb0dd0e8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gng--gng--6b0e36351792936f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_cfb--b9ae476d13c30ba9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_cfb_decrypt--ad102521804c1bb3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_cfb_encrypt--39281afb6e8cb7d0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_ecb--746729b6a25e8fc0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_ecb_decrypt--20ceb214f630980f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_ecb_encrypt--d266a2288ebba381
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_mac--3ce61b6f6ddbe469
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_pipelined_ecb_decrypt--5b65320cb1988465
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: gost28147-89--gost89_pipelined_ecb_encrypt--7cf8d36874f2ed83
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: hamming--ham_7_4_dec--c65bff2fcf3037b4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: hamming--ham_7_4_enc--0ac774647bf50cd0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: hamming--ham_7_4_enc--2d8c1065e38b3402
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: hight--HIGHT_CORE_TOP--f19ddefd6824b097
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: hive--core--100807764afb5657
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: i2c_to_wb--i2c_to_wb_top--cd9fd641c65f3f06
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: i2cgpio--i2c_gpio--470e0b2d3b9dcc42
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: i2cslave--i2cSlaveTop--58aca57775ddd77f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: i2cslave--i2c_master_top--f8d76cc182af2c71
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ima_adpcm_enc_dec--ima_adpcm_dec--dbaa3de56e24d087
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ima_adpcm_enc_dec--ima_adpcm_enc--6aae48d17d4d8bbf
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: integer_square_root--mult_stage--ac620c025d252e60
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: lcd_block--lcd_controller--0a7b4f8339f67b1d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: lwrisc--clock_seg7led_interface--4992dd4b1189ce4d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: lwrisc--hard_clock--fd4ef2b78a854237
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: lwrisc--seg7led_interface--5086f0b25498868e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mc6803--MC6803--62e6cb334d8c14af
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mc6803--MC6803_gen2--a10e07e56305bc7c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mcs-4--clockgen--c675809acc25bd58
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mcs-4--i4001--0c898cd6a0e7dcc8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mcs-4--i4002--094553900444a6c3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mcs-4--i4003--4e24cf40f7dc3ab9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mcs-4--i4004--63694204721d9b34
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mem_ctrl--mc_top--9672e86a0905fef6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mips789--mips_core--9f557b96ee691b66
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mips_16--mips_16_core_top--aeb88ea77ef5bd0e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mmcfpgaconfig--xmsmmc_minimal--d56256c0fa6ed5d0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: mod3_calc--mod3--a36cbbf733d9dea6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: navre--softusb_navre--a52d1340d6c3096c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nec_ir_decoder--nec--1db3874e2878ee0d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nextz80--Next8080--03b6e01b64bff71a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nextz80--NextZ80--4b3a07c9b2223efc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg10--89fcce3b5f4d09a8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg11--c7dc433027eac045
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg12--9efa33b4520507eb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg13--b62801ed063ab2a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg14--ca8bf00603242434
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg15--edcefb262ab2ea38
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg16--9d9d6c585c1e139b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg3--66bd8ccf2cc43f69
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg4--f242710e9f5b5f64
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg5--4b18139f8c2e3c5a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg6--8d62cec1aded2059
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg7--44ef4591a137216a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg8--9d07e47aad5d9fd6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg8--ddd3cee8f9480d45
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: nlprg--nlprg9--5e6143dc7dcdfd8b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: numbert_sort_device--VGA_Ctrl--d2d7433a2e1b6f64
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: oops--map_table--1e597275cc890ca3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: opb_onewire--user_logic--6b2e0c75ce518b7f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: opengfx430--openGFX430--bd16e1d628fcb4ab
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--omsp_gpio--8eb439415688828a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--omsp_timerA--db2f4088723a708d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--openMSP430--74177a571539f734
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--openMSP430--8dcd1c5ea77eee71
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--template_periph_16b--4d02bcfc311f7984
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: openmsp430--template_periph_8b--f9d87c969b9c03b2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: or1k--or1200_top--482142b67ff1b878
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: osdvu--uart--d22b155886a4f8b1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: pairing--tate_pairing--067c98384f45b182
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: pci--pci_bridge32--a038d54f84c7cc0a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: pepelatz_misc--Pepelatz--08e90a186fb0b97b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: pid_controller--PID--a5603ecedca0afe3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: present_encryptor--present_encryptor_top--990f5ebe9db086a1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: priority_encoder--prio_encoder--222d8ef31bb3e441
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ps2--ps2_top--3f5b2d98ca706219
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: pwm--PWM--8d159119b29b8575
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: qspiflash--wbqspiflash--0ca465e5edd32164
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: quadrature_oscillator--auto_oscillator--16aa577596b85c67
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: random_pulse_generator--random_pulse_generator--1fbcb032ac09455e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: reed_solomon_coder--division--64dbf17eb8160780
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: reed_solomon_coder--reedSolomon--d9c64e63847bf258
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: reed_solomon_decoder--RS_dec--d56383c9780bebfc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDAdd--8f8d43ff628e974c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDAdd--f2eaeec6647c3046
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDAddNClk--5484e5934fda226b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDSub--5d3aa7ba68e688a8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDSub4--7535b6b7633f3bc5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BCDSubN--002db63ccfc21ac4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BinToBCD--90c3da39b390d46d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--BinToBCD--e7615da085aebbda
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rf68000--rf68000_plic--38aaffd8090626b5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: round_robin_arbiter--round_robin_arbiter--065ec05f9bc6ffed
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rs_5_3_gf256--RS_5_3_GF256--431dd2a5107c1bbd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rs_decoder_31_19_6--RSDecoder--184193592e8e8c1e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: rtftextcontroller--WXGASyncGen1680x1050_60Hz--56ba050ea768a89f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sasc--sasc_brg--5058e1a7cc19ed87
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sasc--sasc_top--7650002e51b1912d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--arbiter_node--800e02ee691d3419
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--debouncer--1c219a8c2aa115fa
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--demo--b563bda1f7d738c1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--mux_array--f18ae7f8294b3311
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--pulser--c46169e8cba4112e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scalable_arbiter--stretcher--7828785bb7bb0538
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: scct--scct--ec99f9fc289903c4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sdr_ctrl--sdrc_top--e3f7e421748557e3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sdspi--sdspi--816c7f20cd4141f7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: seqalign--sw_pe_affine--8cc2aaa924d58031
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sha3--keccak--b30681833af1cde0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sha_core--sha1--d62a32305bf48bca
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sha_core--sha256--76aceb13685a3b66
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sha_core--sha512--c338ca769be3fac6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: signed_integer_divider--divider_dshift--73dddf269d6ef908
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: simple_agc--agc--426d65e2e6074ebc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_sync--485b16e8329f1567
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_sync--848ba1a04991da7a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_sync--b10e2954c12ab0ee
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_txrx--119219efacc24d40
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_txrx--212cf01636f8420d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: smii--smii_txrx--841696948c487e07
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sockit_owm--sockit_owm--655f9df447efacb5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: softavrcore--avr_core--abb6dd6935153a2f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: softavrcore--avr_io_out--d72690ff470d0041
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: softavrcore--avr_io_timer--3e64a2649bb83cdd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: softavrcore--avr_io_uart--afa19e7d0858c1c9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spdif_transmitter--spdif--89ffc17666f759a2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spi2ram--spi2ram--dfe2fb76c5352440
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spi_verilog_master_slave--spi_master--6b7f515707dab5bb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spi_verilog_master_slave--spi_slave--c99a71831a2cc91d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spicxif--SPIxIF--4c88bf90cbea1a8d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spimaster--spiMaster--380368439e5d5afd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: spislave--spigpio--9cb13255407664a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sqmusic--AY_3_8910_capcom--eb7c60c9729ef5a0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sqmusic--SQM_AMP--e6dfb45c20d317bd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sqmusic--SQM_PWM--ae2a09079d8f423f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sqmusic--sq_opn_eg--8071108268513bba
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ss_pcm--pcm_slv_top--b353666976b88e53
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ssp_slv--SSPx_Slv--fbe93fd0eba52b39
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: statled--statled--b6d445f72f2cb707
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: sub86--sub86--989e6da1f71b4f94
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: synchronous_reset_fifo--fifo--08c474168462fd5b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: systemc_rng--rng--0dd1848fcef8b8ef
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: systemcaes--aes--44fb41ba37aafd37
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: systemcaes--aes192--77b2d29cad4bd676
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: systemcaes--wb_aes_controller--56bb51de445de14c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tcp_socket--arbiter--95e8ae0818ac7bfb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tcp_socket--main--420c20713bcdf78b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tiny_aes--aes_192--a885ac98070d0412
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tiny_aes--aes_256--6ac900fc640af71d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tiny_spi--tiny_spi--76004c447fb47123
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tiny_tate_bilinear_pairing--pairing--8dd9c1e2f0c65ff6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tms1000--tms1000--c5dc4248185fff42
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: trigonometric_functions_in_double_fpu--top--fce9060bc869d613
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tv80--T16450--83635f4fd1782418
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tv80--simple_gmii_top--e3a992429813d355
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tv80--tv80n--181f709be0c648f6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: tv80--tv80s--3fb58d41fda411f2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: uart16550--uart_top--76930661abc61154
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: uart2spi--top--e0b2933f6797a4f8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: uart6551--uart6551sbi--8606a60448f5da15
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: ulpi_wrapper--ulpi_wrapper--77d4258e3dd20deb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb--usbf_top--d7b5085357daec1a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb2uart--core--1742f81c1cae00fe
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb_device_core--usbf_device--8515e22eb27b62ed
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb_ft232h_avalon-mm_interface--ft232h_fifos_interface--227787ad845f42f6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb_host_core--usbh_host--bb4928ea0730cdbf
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: usb_phy--usb_phy--b11c507b456b6e35
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: verilog_fixed_point_math_library--qadd--97724890ff69c880
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: verilog_fixed_point_math_library--qdiv--f2be30dc1c848428
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: verilog_fixed_point_math_library--qmult--a283abb31157b721
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: verilog_fixed_point_math_library--qmults--83b956bb35b77053
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: versatile_fifo--async_fifo_dw_simplex_top--f0e284c5a3293d91
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: versatile_fifo--vfifo_dual_port_ram_sc_dw--4fb47e5bcabbd8ea
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: versatile_fifo--vfifo_dual_port_ram_sc_sw--777b138697afbac4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: vga_lcd--vga_enh_top--92264a60aaac3227
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: via6522--via6522_x12--3cdcdcc530fd6492
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: vspi--spiifc--d429df15ee2ccbbb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: warp--warp--21a96cd7158598ec
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb2axip--axlite2wbsp--f5de2c6c9c3c7f28
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb2axip--demoaxi--3137bd0aba7010e7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb2axip--wbm2axilite--c6b1185d2d180473
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb2axip--wbxbar--81c778867936cd4d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_async_mem_bridge--top--bd6e855e26232bda
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_flash--wb_flash--ad3dcadc17794b6a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--serirq_host--bf5626f5f8223931
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--serirq_slave--7a8ca7ab65ae7c40
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--wb_dreq_host--e110214cfbdab761
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--wb_dreq_periph--f32754c151df3019
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--wb_lpc_host--d48027c668099e24
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_lpc--wb_regfile--d96bbd02a23a0a28
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_size_bridge--wb_size_bridge--133ff5c4df146862
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wb_to_amba--wb_arm_slave_top--404e62d91a8990a4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wbpwmaudio--toplevel--08f1e6107a91b9ba
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wbuart32--wbuart--7490b9b66828787d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wf3d--fm_3d_wrapper--9cbe27820977c683
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wf3d--fm_vga_wrapper--fb4e8525b4c3fca5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wf3d--rand_delay_r--06727433d049b013
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: wf3d--wf3d_axi_top--b7749c0c05cec747
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: xge_mac--xge_mac--01f8e5d549babf30
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: xspi--generic_intr_stat_reg--565835b2086afb3b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: xspi--xspi_cfg--b5ee0cdd7d3c5656
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: xspi--xspi_if--d4f267f92650fb92
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: xtea--xtea--e5cd5c042587b9f7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opencores
+  sample_id: zx_ula--ula--bc3ad1ee147eaf8f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: adc_ctrl--adc_ctrl--89cb46b61287b5f1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: aes--aes--8f73d99ef3fd5f18
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: alert_handler--alert_handler--8a61692a5c8df835
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: aon_timer--aon_timer--9e4a76ce3dcbd491
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: cheriot--cheriot--45dcf25afecf12f9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: clkmgr--clkmgr--63ad6650b6968b99
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: csrng--csrng--4ae65be3a5e7c5a9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: dma--dma--a5e7b6f0ec6eddc7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: edn--edn--4570ee2d981d870f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: entropy_src--entropy_src--690ca02a08c3cea9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: gpio--gpio--d4d16e79d66ce79a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: hmac--hmac--5a309774edd22054
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: i2c--i2c--aed37f5697670ee5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: keymgr--keymgr--352c7e91377461f8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: keymgr_dpe--keymgr_dpe--5b1f4432130b1b4d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: kmac--kmac--7b2d90a8b61acc84
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: lc_ctrl--lc_ctrl--9374242099c0615c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: mbx--mbx--82a1a3684d7304e3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: otbn--otbn--311c61222bf45278
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: otp_ctrl--otp_ctrl--397122af0416fa75
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: pattgen--pattgen--39be81697dc37c76
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: pinmux--pinmux--0df580b930e2dcad
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: pwrmgr--pwrmgr--67b8f3633466b1c6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rom_ctrl--rom_ctrl--48b37adcdd40485c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rram_ctrl--rram_ctrl--f552c766d601331a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rstmgr--rstmgr--b705255ac6d46d44
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rv_core_ibex--rv_core_ibex--c040f5b5ead2cfb4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rv_dm--rv_dm--70af865d276e6878
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rv_plic--rv_plic--87a1ea1b3f47872d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: rv_timer--rv_timer--345419817afa9cc2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: soc_dbg_ctrl--soc_dbg_ctrl--0ef3f6e15cc49efa
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: spi_device--spi_device--56d3e5b9d997c081
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: spi_host--spi_host--701dc817be94b7a9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: sram_ctrl--sram_ctrl--cea6fe9e21acd74b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: sysrst_ctrl--sysrst_ctrl--d113810e384482e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--sram2tlul--83a5347baeaf2ef4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_adapter_dmi--17a09b4a63cd86a0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_adapter_host--17f39d4f1bfb8c4d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_adapter_sram--398eb6a12f9ce6d4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_adapter_sram_racl--71b055861946258d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_adapter_vh--a658fec58b1323bd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_jtag_dtm--787ea8db61c7ad21
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_lc_gate--9537e254fca19623
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_request_loopback--395d2abb3bc6328d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_socket_1n--317e189719d1834b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: tlul--tlul_socket_m1--f34b64839b6842f8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: uart--uart--02b51881d1857212
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: usbdev--usb_fs_nb_pe--d5117f548fd4d56c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: opentitan
+  sample_id: usbdev--usbdev--0b6fe427579e18c1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: adv_dbg_if--adbg_axionly_top--9b3cfd45c63f5395
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: adv_dbg_if--adbg_lintonly_top--950cbdb0de22316b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: adv_dbg_if--adv_dbg_if--118a90edfd76eb58
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: apb2per--apb2per--27956ec74e29c698
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: apb_adv_timer--apb_adv_timer--aa6b35c2c05b9051
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: apb_fll_if--apb_fll_if--ad7a975cacf44de9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: apb_gpio--apb_gpio--00457173263720c7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: axi2mem--axi2mem--76d277f8f456a9b1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: axi2per--axi2per--bab6f6256d44106e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: cluster_interconnect--XBAR_PE--52dc3349a1b90151
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: cluster_interconnect--XBAR_TCDM_WRAPPER--5a6fe6b9171c5181
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: cluster_interconnect--amo_shim--1b5d4c2e9481ff58
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--cb_filter--bc16f5da062541c5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--cdc_4phase--c633f9814b1a690f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--cdc_fifo_2phase--4bf9dd40c97d77d8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--cdc_fifo_gray--94703c24477ae1d3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--clk_int_div--ea52f02b49cd0c84
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--edge_propagator--609a2466f9fd1dcc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--exp_backoff--e6b24e39f8c803a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--isochronous_4phase_handshake--aa477ff8d716da56
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--isochronous_spill_register--2591b33cbca2c60c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--lfsr--2196115bb31a47a3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--lfsr_8bit--54f45999e924b22f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--mv_filter--476d8bcbf714dd97
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--plru_tree--40f7a831c930f6ca
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--stream_arbiter--3939f7a605ae24c8
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--stream_delay--9b0ca1c5d5fb9a51
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--stream_fork_dynamic--f6e62fd78ff9a16d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--stream_omega_net--1021142a0c4d5365
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: common_cells--stream_to_mem--b6d8cf57bced5799
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: cv32e40p--riscv_alu_basic--710f74e4a0d05b24
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: cv32e40p--riscv_core--fdf71912830ce0d5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: fpu_div_sqrt_mvp--div_sqrt_mvp_wrapper--e1d65ccc0e87621f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: generic_fll--FLL_digital--ab63d8cf4a234841
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hci--hci_core_cmd_queue--57c6a9bd078a90d7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hier-icache--AXI4_REFILL_Resp_Deserializer--bee7093002073060
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hwpe-ctrl--hwpe_ctrl_seq_mult--9a265b3a880f550b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hwpe-ctrl--hwpe_ctrl_uloop--8208b0a1b2b1c74f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hwpe-stream--hwpe_stream_fifo_ctrl--12ac68a46e517946
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: hwpe-stream--hwpe_stream_streamer_queue--f6c64c272fa89f53
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: ibex--ibex_core--794e517c2fb1cbd7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: icache-intc--icache_intc--edbfd7b9f01a55dc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: jtag_pulp--tap_top--bba37f561bfc73fd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: l2_tcdm_hybrid_interco--XBAR_BRIDGE--098b40466084aafe
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: l2_tcdm_hybrid_interco--XBAR_L2--14f87f92cb22baf7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: l2_tcdm_hybrid_interco--l2_tcdm_demux--d7a37bfc9d7ba03d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: l2_tcdm_hybrid_interco--lint_2_apb--74ede1ddf5220214
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: l2_tcdm_hybrid_interco--lint_2_axi--fc365dba934c6b4b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: mchan--mchan--50b7f71e4ee4ce94
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: per2axi--per2axi--8d2b0cd0ad269933
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp--jtag_tap_top--3833b3f3f737d1f9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp--rtc_clock--32ae2534c7e13f61
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp--rtc_date--a2200d3efacac222
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp_cluster--core_demux--5e5d143e4c2beab1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp_cluster--periph_demux--d1e9d14aca89614e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp_soc--apb_clkdiv--1d34bcbbece12b7d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp_soc--glitch_free_clk_mux--4d9825d60f8a0cce
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: pulp_soc--obi_pulp_adapter--43dff8f5f80f0337
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: riscv-dbg--dm_obi_top--167cd13f9a75b0b4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: riscv-dbg--dmi_jtag--a8735da127b5ca32
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: timer_unit--apb_timer_unit--e810e7bc6b584c12
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_camera--camera_if--9a1bf5f7ed912f92
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--io_clk_gen--eef94df04da8b889
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--io_event_counter--7f5bae11553ffb7f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--io_tx_fifo_dc--03bbfcd4033ab5d6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--io_tx_fifo_mark--7cd75a7a7396fce5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--udma_clkgen--d8f59f81554222d5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_core--udma_core--abea3fd4dc04a931
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_external_per--udma_external_per_top--31c25c7beaaffc13
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_filter--udma_filter--c822acc5d5b44564
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_hyper--udma_hyper_top--7ea7d75d2ee97e14
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_i2c--udma_i2c_top--61e0dfcf5c5a0eb1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_i2s--udma_i2s_top--16330c1995d2347f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_qspi--udma_spim_top--2119b26598f6e192
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_sdio--udma_sdio_top--a3ba470584653ecf
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: pulp
+  sample_id: udma_uart--udma_uart_top--86233f0327b40567
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_CLINT_tl--StandAloneCLINT--a85abcbca8bf4b8c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_DebugModule_axi4--StandAloneDebugModule--c416593a238303e4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_DebugModule_tl--StandAloneDebugModule--88d14a73feea9fca
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MaskExtractor--MaskExtractor--3baf607a1522a561
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_Mgu--Mgu--d96b343a1ab1916f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_CSR--CSR--db14ce0576396653
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FAlu--FAlu--52330b9f666a2cb4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FCVT--FCVT--7909a5a34ed1481f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FDivSqrt--FDivSqrt--7c388218b4b40b19
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FMA--FMA--858d34339757fae2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Fence--Fence--69b477d4a34638ca
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_JumpUnit--JumpUnit--767a822d556497e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_MulUnit--MulUnit--fbb9eacd2692a00a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VCVT--VCVT--eec586eda7ab537d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VCVT_1--VCVT_1--88d3c0141fbf17bd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VCVT_2--VCVT_2--34f44d574eb8cfd0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSetRiWi--VSetRiWi--8b370e5e9f749eb3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSetRiWvf--VSetRiWvf--56ab2fb2e2421a1b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSetRvfWvf--VSetRvfWvf--8e29f551969f3b46
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_NewCSR--NewCSR--42f6866badd0a35e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_PLIC_axi4--StandAlonePLIC--89a4133e1321cec1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_PLIC_tl--StandAlonePLIC--0ab92eeb0482f836
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_SYSCNT_axi4--StandAloneSYSCNT--88adde819272f586
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_SYSCNT_tl--StandAloneSYSCNT--f5ec9328aa53eeb5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Alu--Alu--288a9002ddfdcd92
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Bku--Bku--66fe2f7772f47af5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_DivUnit--DivUnit--ae950df7e91a6e88
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VCVT_8--VCVT_8--1dba4ffbfbb8365b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VFAlu--VFAlu--d0171bc06960dcc5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VFDivSqrt--VFDivSqrt--3ccbf0ea31fdba61
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VFMA--VFMA--854812e3ceea6b2a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VIAluFix--VIAluFix--e8e2d604f92a578a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VIDiv--VIDiv--912ed079b0dbfd55
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VIMacU--VIMacU--a008d7925a9793b2
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VIPU--VIPU--5377def02ee2e26e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VPPU--VPPU--7bff81eba37bf58b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IBuffer--IBuffer--7d42917dd7bd574e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_L2TlbPrefetch--L2TlbPrefetch--1d3976831e8a6cad
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadQueueRAR--LoadQueueRAR--c86701197b549bc6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_MissQueue--MissQueue--c27bac4d7337e400
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueAluCsrFenceDiv--IssueQueueAluCsrFenceDiv--6bb69f0b0c90c4c6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_ICache--ICache--49490882c7d78acf
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_DCache--DCache--f73a8358f4603697
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_TL2TLCoupledL2--TL2TLCoupledL2--10c8a9685d87f924
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Slice--Slice--73140b6bae9492a3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Slice_1--Slice_1--2da2b19a77e844e4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_ICacheMainPipe--ICacheMainPipe--0d0750369acbac5b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_ICacheMissUnit--ICacheMissUnit--30ef9448ea08f60f
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IPrefetchPipe--IPrefetchPipe--9b2b4eaacd95f8a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_WayLookup--WayLookup--3086ac47eb4df200
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_InstrUncache--InstrUncache--763104c99fef68d9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_ProbeQueue--ProbeQueue--5accf414b06b7d4e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_WritebackQueue--WritebackQueue--411845558c6e98c1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_L2TLB--L2TLB--61a0d7f6b229936d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_TLB--TLB--378b77fe3af0a99c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_TLBNonBlock--TLBNonBlock--2f768f77e5826f51
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_TLBNonBlock_1--TLBNonBlock_1--8499034a14fe5467
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_PTW--PTW--3cc83f40f375831e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LLPTW--LLPTW--c386df59fb17324e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_HPTW--HPTW--c0ee8f6b6e68659d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_PtwCache--PtwCache--6327148c4e4e9d30
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Bitmap--Bitmap--40ecd2bc1f163b45
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_BitmapCache--BitmapCache--2b235ec7dc7bc761
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_L2TlbMissQueue--L2TlbMissQueue--3799a9a1f6ee7d8e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Frontend--Frontend--6c30cf0b0982a489
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Predictor--Predictor--3df61376614f9d39
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_NewIFU--NewIFU--4f1b8cd646fd3ec4
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Ftq--Ftq--ef885ad09713877d
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_PreDecode--PreDecode--0d4fa942acece767
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FTB--FTB--1c50eb545f7a8e2b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FauFTB--FauFTB--52403701b6b0ea70
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_ITTage--ITTage--285b55679bdc44b3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Tage_SC--Tage_SC--53b96e41f395579b
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_RAS--RAS--30752c09aed363e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_DecodeStage--DecodeStage--90c319f4ab5f24c3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_DecodeUnit--DecodeUnit--f25350928674b11a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_FusionDecoder--FusionDecoder--e16622a080a4f8fc
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Rename--Rename--922e54cf78c339d5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_RenameTableWrapper--RenameTableWrapper--5d8863220d74d49a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_NewDispatch--NewDispatch--206e285d48003c82
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Scheduler--Scheduler--174f7bf51bad3890
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Scheduler_1--Scheduler_1--2c407f18e5be0c4c
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Scheduler_2--Scheduler_2--3846607eddad23b9
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Scheduler_3--Scheduler_3--4f2395897d98b553
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Rob--Rob--46106d49240dda9e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_RenameBuffer--RenameBuffer--9e64d140608b74f5
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadQueue--LoadQueue--179816038f1e6b19
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VirtualLoadQueue--VirtualLoadQueue--529f2eeee0160beb
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadQueueRAW--LoadQueueRAW--86c218595087d22a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadQueueReplay--LoadQueueReplay--8a391686a7b78145
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadQueueUncache--LoadQueueUncache--915c32e1c35f4966
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_StoreQueue--StoreQueue--c46c47ad1b948c40
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LsqWrapper--LsqWrapper--b3d6a253e7443342
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_Sbuffer--Sbuffer--55741dc8019260df
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadUnit--LoadUnit--136d3691c969c687
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_StoreUnit--StoreUnit--9e141b3a901c04df
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_AtomicsUnit--AtomicsUnit--0ea43c2352bb63a1
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_LoadMisalignBuffer--LoadMisalignBuffer--9078da0c5b4437a7
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_StoreMisalignBuffer--StoreMisalignBuffer--42ebb521e05eeb3a
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VLSplitImp--VLSplitImp--a5176205b2341233
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSSplitImp--VSSplitImp--c493f6b788901272
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VLMergeBufferImp--VLMergeBufferImp--778032427cbc1110
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSMergeBufferImp--VSMergeBufferImp--b18b6d3107226830
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VfofBuffer--VfofBuffer--032259b927d94185
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_VSegmentUnit--VSegmentUnit--cd4678669e253f08
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueAluBrhJmpI2fVsetriwiVsetriwvfI2v--IssueQueueAluBrhJmpI2fVsetriwiVsetriwvfI2v--7ba78054c007812e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueAluMulBkuBrhJmp--IssueQueueAluMulBkuBrhJmp--90e1e78b7fd986d0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueFaluFcvtF2vFmacFdiv--IssueQueueFaluFcvtF2vFmacFdiv--7fa3065acaee4042
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueFaluFmac--IssueQueueFaluFmac--8fdf8093c5e991b3
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueFaluFmacFdiv--IssueQueueFaluFmacFdiv--7804238c1c1066e6
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueLdu--IssueQueueLdu--8de66aa41123ee84
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueStaMou--IssueQueueStaMou--3b8dc4fb23e08936
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueStdMoud--IssueQueueStdMoud--5508ad7578991e2e
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueVfdivVidiv--IssueQueueVfdivVidiv--409aaa2c4abff994
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueVfmaVialuFixVfalu--IssueQueueVfmaVialuFixVfalu--d5e846b59e6261f0
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueVfmaVialuFixVimacVppuVfaluVfcvtVipuVsetrvfwvf--IssueQueueVfmaVialuFixVimacVppuVfaluVfcvtVipuVsetrvfwvf--e974bf2e2d81ee49
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueVlduVstu--IssueQueueVlduVstu--816c08d2b854c8dd
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP
+- source: xiangshan
+  sample_id: xiangshan_MinimalConfig_IssueQueueVlduVstuVseglduVsegstu--IssueQueueVlduVstuVseglduVsegstu--d37ab49d8b964521
+  focus: full original IP corpus; skip previously generated C/V/R samples; breadth-first
+    one contract per IP

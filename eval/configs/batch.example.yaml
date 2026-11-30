@@ -1,0 +1,22 @@
+# One entry = one model/API + one task + one independent result directory.
+# Paths are relative to the project root. Keys belong in eval/.env or exports.
+# Global RTLBENCH_MODEL / RTLBENCH_BASE_URL do not override these entries.
+max_parallel: 2
+runs:
+  - name: model_a_end_to_end
+    task: end_to_end
+    levels: [E0, E1]
+    llm:
+      model: MODEL_A
+      base_url: https://api-a.example.com/v1
+      api_key_env: MODEL_A_API_KEY
+    output: eval/outputs/model_a_end_to_end
+
+  - name: model_b_detection
+    task: detection
+    levels: [D0, D1]
+    llm:
+      model: MODEL_B
+      base_url: https://api-b.example.com/v1
+      api_key_env: MODEL_B_API_KEY
+    output: eval/outputs/model_b_detection
